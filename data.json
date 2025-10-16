@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "img": "https://i.pinimg.com/736x/2e/bc/ec/2ebcecf296187879a057c399f8a628b3.jpg",
+    "name": "Yuyan",
+    "age": 22,
+    "country": "China",
+    "job": "Graphic Designer"
+  },
+  {
+    "id": 2,
+    "img": "https://i.pinimg.com/1200x/04/60/43/0460432ddabb55c32ac2167d3b9c48bb.jpg",
+    "name": "Sok Dara",
+    "age": 20,
+    "country": "Cambodia",
+    "job": "Web Developer"
+  },
+  {
+    "id": 3,
+    "img": "https://i.pinimg.com/1200x/17/7f/38/177f387a8411f1964ef4792f8172c91d.jpg",
+    "name": "Aiko Tanaka",
+    "age": 25,
+    "country": "Japan",
+    "job": "UI/UX Designer"
+  },
+  {
+    "id": 4,
+    "img": "https://i.pinimg.com/736x/cf/ed/ec/cfedec84380358b0f7f5ed125037f61d.jpg",
+    "name": "Kim Sreyneang",
+    "age": 19,
+    "country": "Cambodia",
+    "job": "Student"
+  },
+  {
+    "id": 5,
+    "img": "https://i.pinimg.com/1200x/f6/5a/53/f65a5380fba5483838d523b2a4203d8c.jpg",
+    "name": "Nina Patel",
+    "age": 23,
+    "country": "India",
+    "job": "Mobile App Developer"
+  },
+  {
+    "id": 6,
+    "img": "https://i.pinimg.com/736x/c5/b1/2e/c5b12ebbbd80054537e0a8787d02b2df.jpg",
+    "name": "Lisa Wong",
+    "age": 27,
+    "country": "Singapore",
+    "job": "Marketing Manager"
+  },
+  {
+    "id": 7,
+    "img": "https://i.pinimg.com/1200x/d0/6b/8e/d06b8ed779e6b285a460e16fcc5ac93f.jpg",
+    "name": "John Smith",
+    "age": 30,
+    "country": "USA",
+    "job": "Software Engineer"
+  },
+  {
+    "id": 8,
+    "img": "https://i.pinimg.com/1200x/4b/63/80/4b6380a76d573a462897939bea2ed025.jpg",
+    "name": "Sophea Chan",
+    "age": 21,
+    "country": "Cambodia",
+    "job": "Content Creator"
+  },
+  {
+    "id": 9,
+    "img": "https://i.pinimg.com/736x/7e/dd/d6/7eddd6ba05184c6c67bd3b26d31518eb.jpg",
+    "name": "Minho Park",
+    "age": 26,
+    "country": "Korea",
+    "job": "Photographer"
+  },
+  {
+    "id": 10,
+    "img": "https://i.pinimg.com/736x/f5/3e/88/f53e88ee4617f740cf178dcd62bc26fa.jpg",
+    "name": "Emma Brown",
+    "age": 24,
+    "country": "Canada",
+    "job": "Data Analyst"
+  }
+]
